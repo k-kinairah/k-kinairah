@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="208" viewBox="0 0 900 208" role="img"><title>Kin Ira — Computer Science and software development; building useful software, one idea at a time.</title>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#0A0D1D"/><stop offset=".58" stop-color="#18152E"/><stop offset="1" stop-color="#26192E"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#FF4F9A"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#C53D88" stop-opacity=".23"/><stop offset="1" stop-color="#C53D88" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#B49ADF" stroke-opacity=".08"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="898" height="206" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)"><rect width="900" height="208" fill="url(#base)"/><rect width="900" height="208" fill="url(#grid)"/><ellipse cx="792.0" cy="87.36" rx="432.0" ry="208.0" fill="url(#glow)"/><path d="M0 2H900" stroke="url(#accent)" stroke-width="4"/>
+<path d="M629 0V208M652 0V208" stroke="#A78BFA" stroke-opacity=".13"/>
+<g transform="translate(740 101)" fill="none">
+<circle r="70" stroke="#72577B" stroke-width="1" stroke-dasharray="3 7"/>
+<circle r="54" stroke="#A78BFA" stroke-opacity=".46"/>
+<ellipse rx="79" ry="30" transform="rotate(-38)" stroke="#FF4F9A" stroke-width="1.5"/>
+<ellipse rx="79" ry="30" transform="rotate(38)" stroke="#A78BFA" stroke-opacity=".65"/>
+<path d="M-14 -21L-35 0L-14 21M14 -21L35 0L14 21M8 -24L-8 24" stroke="#F5EDF7" stroke-width="3" stroke-linecap="round"/>
+<circle r="4" cx="61" cy="-42" fill="#FF4F9A"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle r="3" cx="-57" cy="45" fill="#A78BFA"/>
+</g>
+<rect x="38" y="31" width="5" height="15" rx="2" fill="#FF4F9A"/><text x="54" y="44" fill="#FF85B8" font-size="12" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" letter-spacing="2">KIN @ GITHUB</text><text x="39" y="111" fill="#F5EDF7" font-size="60" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">Kin Ira</text><text x="42" y="142" fill="#C8B6EE" font-size="14" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="500" >COMPUTER SCIENCE  /  SOFTWARE DEVELOPMENT</text><defs><clipPath id="typing"><rect x="42" y="153" width="540" height="29"><animate attributeName="width" values="0;540;540;0" keyTimes="0;.38;.88;1" dur="7s" repeatCount="indefinite"/></rect></clipPath></defs><text x="42" y="175" fill="#FF75B0" font-size="17" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="500" clip-path="url(#typing)">&gt; Building useful software, one idea at a time.</text></g>
+<rect x="1" y="1" width="898" height="206" rx="14" fill="none" stroke="#483051" stroke-width="1.5"/></svg>

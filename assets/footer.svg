@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="66" viewBox="0 0 900 66" role="img"><title>Build with curiosity. Improve with purpose.</title>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#0A0D1D"/><stop offset=".58" stop-color="#18152E"/><stop offset="1" stop-color="#26192E"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#FF4F9A"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#C53D88" stop-opacity=".23"/><stop offset="1" stop-color="#C53D88" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#B49ADF" stroke-opacity=".08"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="898" height="64" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)"><rect width="900" height="66" fill="url(#base)"/><rect width="900" height="66" fill="url(#grid)"/><ellipse cx="792.0" cy="27.72" rx="432.0" ry="66.0" fill="url(#glow)"/><path d="M0 2H900" stroke="url(#accent)" stroke-width="3"/><text x="450" y="39" fill="#D8C2EB" font-size="13" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="500" text-anchor="middle" letter-spacing="1.5">BUILD WITH CURIOSITY. IMPROVE WITH PURPOSE.</text></g>
+<rect x="1" y="1" width="898" height="64" rx="14" fill="none" stroke="#483051" stroke-width="1.5"/></svg>

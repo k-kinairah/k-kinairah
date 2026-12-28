@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="35" viewBox="0 0 190 35" role="img"><title>VIEW REPOSITORY</title>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#0A0D1D"/><stop offset=".58" stop-color="#18152E"/><stop offset="1" stop-color="#26192E"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#FF4F9A"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#C53D88" stop-opacity=".23"/><stop offset="1" stop-color="#C53D88" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#B49ADF" stroke-opacity=".08"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="188" height="33" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)"><rect width="190" height="35" fill="url(#base)"/><rect width="190" height="35" fill="url(#grid)"/><ellipse cx="167.2" cy="14.7" rx="91.2" ry="35.0" fill="url(#glow)"/><rect x="1" y="1" width="188" height="33" rx="10" fill="#211832" stroke="#A78BFA" stroke-opacity=".7"/><path d="M167 21l8-8m-8 0h8v8" fill="none" stroke="#A78BFA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="13" y="22" fill="#A78BFA" font-size="12" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" >VIEW REPOSITORY</text></g>
+<rect x="1" y="1" width="188" height="33" rx="14" fill="none" stroke="#483051" stroke-width="1.5"/></svg>

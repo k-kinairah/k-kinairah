@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="35" viewBox="0 0 128 35" role="img"><title>LINKEDIN</title>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#0A0D1D"/><stop offset=".58" stop-color="#18152E"/><stop offset="1" stop-color="#26192E"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#FF4F9A"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#C53D88" stop-opacity=".23"/><stop offset="1" stop-color="#C53D88" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#B49ADF" stroke-opacity=".08"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="126" height="33" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)"><rect width="128" height="35" fill="url(#base)"/><rect width="128" height="35" fill="url(#grid)"/><ellipse cx="112.64" cy="14.7" rx="61.44" ry="35.0" fill="url(#glow)"/><rect x="1" y="1" width="126" height="33" rx="10" fill="#211832" stroke="#FF8BBE" stroke-opacity=".7"/><path d="M105 21l8-8m-8 0h8v8" fill="none" stroke="#FF8BBE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="13" y="22" fill="#FF8BBE" font-size="12" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="700" >LINKEDIN</text></g>
+<rect x="1" y="1" width="126" height="33" rx="14" fill="none" stroke="#483051" stroke-width="1.5"/></svg>
