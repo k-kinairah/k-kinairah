@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84">
+<title>Let’s connect — open to software development internships and collaboration</title>
+<defs><linearGradient id="accent"><stop stop-color="#FF4F9A"/><stop offset=".48" stop-color="#A78BFA"/><stop offset="1" stop-color="#71365F" stop-opacity="0"/></linearGradient></defs>
+<style>.head{fill:#F5EDF7}.sub{fill:#BFAED9}@media(prefers-color-scheme:light){.head{fill:#342341}.sub{fill:#6C587D}}</style>
+<path d="M2 3H898" stroke="url(#accent)" stroke-width="1.5"/>
+<rect x="2" y="25" width="3" height="20" rx="1.5" fill="#FF4F9A"/>
+<text x="16" y="44" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" fill="#F5EDF7" class="head">Let’s connect.</text>
+<text x="16" y="72" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#BFAED9" class="sub">Open to software development internships and collaboration.</text>
+</svg>

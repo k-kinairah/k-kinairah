@@ -68,13 +68,9 @@
   <img src="./assets/terminal.svg" width="100%" alt="Developer terminal: Kin Ira, Computer Science student in the Philippines. Full-stack development, AI, automation and backend engineering."/>
 </p>
 
-<p><img src="./assets/section-connect.svg" width="100%" alt="Let's connect"/></p>
-<p align="center">
-  <a href="https://cinie.vercel.app"><img src="./assets/portfolio-button.svg" alt="Visit portfolio"/></a>
-  <a href="https://www.linkedin.com/in/kinairah"><img src="./assets/linkedin-button.svg" alt="Connect on LinkedIn"/></a>
-  <a href="https://github.com/k-kinairah"><img src="./assets/github-button.svg" alt="Find me on GitHub"/></a>
-</p>
-
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Build with curiosity. Improve with purpose."/>
+<p><img src="./assets/connect-signoff.svg" width="100%" alt="Let's connect. Open to software development internships and collaboration."/></p>
+<p>
+  <a href="https://cinie.vercel.app"><img src="./assets/contact-portfolio.svg" alt="Portfolio"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/kinairah"><img src="./assets/contact-linkedin.svg" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://github.com/k-kinairah"><img src="./assets/contact-github.svg" alt="GitHub"/></a>
 </p>
