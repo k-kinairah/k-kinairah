@@ -1,65 +1,80 @@
 
-<!-- ================================================= -->
-<!--                 HEADER / BANNER                    -->
-<!-- ================================================= -->
+<!-- ================================================== -->
+<!--                 MAIN HEADER                        -->
+<!-- ================================================== -->
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:100B1D,40:35215E,75:7046A5,100:AA83D6&height=220&section=header&text=KIN%20IRA&fontSize=65&fontColor=F5EEFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20COMPUTER%20SCIENCE&descSize=14&descAlignY=60&descColor=D7C3F5&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D162B,35:25203F,65:71385F,100:F04491&height=230&section=header&text=KIN%20IRA&fontSize=68&fontColor=FFF3FA&fontAlignY=38&desc=SOFTWARE%20DEVELOPMENT%20%20%7C%20AI%20%20%7C%20AUTOMATION&descSize=13&descAlignY=59&descColor=FFB5D2&animation=fadeIn"
     width="100%"
   />
 </p>
 
-<!-- ================================================= -->
+<!-- ================================================== -->
 <!--                 TYPING ANIMATION                   -->
-<!-- ================================================= -->
+<!-- ================================================== -->
 
-<h3 align="center">
+<p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=BFA0FF&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Building+software+with+purpose.;Exploring+AI+and+intelligent+systems.;Turning+ideas+into+real+applications.;Always+learning.+Always+building."
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FF75AA&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;Computer+Science+Student.;Building+software+that+solves+problems.;Exploring+AI+and+intelligent+systems.;Turning+ideas+into+reality."
   />
-</h3>
+</p>
 
 <p align="center">
   <a href="https://cinie.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-7046A5?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/PORTFOLIO-F04491?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/kinairah">
-    <img src="https://img.shields.io/badge/LINKEDIN-503477?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-25203F?style=for-the-badge&logo=linkedin&logoColor=FF8EBB"/>
   </a>
   <a href="https://github.com/k-kinairah">
-    <img src="https://img.shields.io/badge/GITHUB-302344?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GITHUB-25203F?style=for-the-badge&logo=github&logoColor=FF8EBB"/>
   </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=k-kinairah&label=PROFILE%20VIEWS&color=F04491&style=flat-square" />
 </p>
 
 ---
 
-<!-- ================================================= -->
-<!--                    ABOUT ME                       -->
-<!-- ================================================= -->
+<!-- ================================================== -->
+<!--                    ABOUT ME                        -->
+<!-- ================================================== -->
 
-## `01` — ABOUT ME
+## ✦ 01 / ABOUT ME
 
-Hi! I'm **Kin Ira**, a Computer Science student interested in building practical software solutions and exploring the possibilities of technology.
+```yaml
+name: Kin Ira
+role: Computer Science Student
+interests:
+  - Full-Stack Development
+  - Artificial Intelligence
+  - Software Engineering
+  - Automation
 
-I enjoy developing applications, experimenting with AI integration, and creating systems that solve real-world problems.
+currently:
+  - Building real-world applications
+  - Exploring AI integration
+  - Improving development skills
+```
 
-- 🎓 Computer Science student
-- 💻 Interested in full-stack development
-- 🤖 Exploring AI integration and automation
-- 🗄️ Interested in database design and system development
-- 🚀 Always learning, building, and improving
+I'm a Computer Science student who enjoys transforming ideas into functional software.
+
+I love exploring how technology works, developing practical applications, and finding creative ways to solve real-world problems.
+
+I believe the best way to learn is to keep building, experimenting, and improving.
 
 ---
 
-<!-- ================================================= -->
-<!--                   TECH STACK                      -->
-<!-- ================================================= -->
+<!-- ================================================== -->
+<!--                   TECH STACK                       -->
+<!-- ================================================== -->
 
-## `02` — TECH STACK
+## ✦ 02 / TECH ARSENAL
 
 <p align="center">
-  <b>LANGUAGES</b>
+  <b>PROGRAMMING LANGUAGES</b>
   <br/><br/>
   <img src="https://skillicons.dev/icons?i=python,php,js,html,css&theme=dark" />
 </p>
@@ -67,7 +82,7 @@ I enjoy developing applications, experimenting with AI integration, and creating
 <p align="center">
   <b>FRAMEWORKS & DEVELOPMENT</b>
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,fastapi,tailwind,bootstrap&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind&theme=dark" />
 </p>
 
 <p align="center">
@@ -78,165 +93,189 @@ I enjoy developing applications, experimenting with AI integration, and creating
 
 ---
 
-<!-- ================================================= -->
-<!--                 FEATURED PROJECTS                 -->
-<!-- ================================================= -->
+<!-- ================================================== -->
+<!--                  PROJECTS                          -->
+<!-- ================================================== -->
 
-## `03` — FEATURED PROJECTS
+## ✦ 03 / SELECTED PROJECTS
 
 <p align="center">
-  <i>A collection of things I've built and worked on.</i>
+  <i>Some things I've been working on.</i>
 </p>
 
-### ◈ 01. Secret Grounds
+### ◈ 01 — SECRET GROUNDS
 
 **Gaming Lounge Management System**
 
-A management platform designed for gaming lounge operations, featuring customer session monitoring, billing, membership management, and a voice-based Shift Assistant.
+A full-stack management platform designed to streamline gaming lounge operations through session monitoring, billing, membership management, and AI-assisted staff workflows.
 
-**Highlights:**
-- Gaming session and customer management
+**Key Features**
+- Customer and computer session management
 - Billing and operational management
 - Voice-based AI Shift Assistant
 - AI agent integration using MCP and Strands Agents
 
-`Python` `FastAPI` `Next.js` `SQLite` `MCP` `Amazon Bedrock`
+**Built with:** Python · FastAPI · Next.js · SQLite · MCP · Amazon Bedrock
 
 <p align="center">
   <a href="https://github.com/k-kinairah/secret-grounds-manager">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=k-kinairah&repo=secret-grounds-manager&theme=tokyonight&hide_border=true&bg_color=100B1D&title_color=C4A7FF&icon_color=A78BFA&text_color=E5DDF5" width="85%"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=k-kinairah&repo=secret-grounds-manager&bg_color=0D162B&title_color=FF75AA&icon_color=F04491&text_color=E7DDEC&hide_border=true" width="90%" />
   </a>
 </p>
 
-### ◈ 02. SmartLib
+---
+
+### ◈ 02 — SMARTLIB
 
 **AI-Powered Library Management System**
 
 A library management platform featuring a touchscreen kiosk, librarian dashboard, catalog search, and AI-powered book recommendations.
 
-**Highlights:**
-- Library catalog and book management
-- Touchscreen-based library kiosk
+**Key Features**
+- Book and catalog management
+- Touchscreen library kiosk
 - Librarian dashboard
-- AI-based book recommendation feature
+- AI-based book recommendations
 
-`PHP` `MySQL` `JavaScript` `HTML` `CSS` `Bootstrap`
+**Built with:** PHP · MySQL · JavaScript · HTML · CSS · Bootstrap
 
 <p align="center">
   <a href="https://github.com/k-kinairah/smartlibrary">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=k-kinairah&repo=smartlibrary&theme=tokyonight&hide_border=true&bg_color=100B1D&title_color=C4A7FF&icon_color=A78BFA&text_color=E5DDF5" width="85%"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=k-kinairah&repo=smartlibrary&bg_color=0D162B&title_color=FF75AA&icon_color=F04491&text_color=E7DDEC&hide_border=true" width="90%" />
   </a>
 </p>
 
-### ◈ 03. Perya Color Game
+---
+
+### ◈ 03 — PERYA COLOR GAME
 
 **Interactive Web Application**
 
-A browser-based color game built using core web technologies.
+A browser-based color game built with core web technologies.
 
-`HTML` `CSS` `JavaScript`
+**Built with:** HTML · CSS · JavaScript
 
 <p align="center">
   <a href="https://github.com/k-kinairah/perya-color-game">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=k-kinairah&repo=perya-color-game&theme=tokyonight&hide_border=true&bg_color=100B1D&title_color=C4A7FF&icon_color=A78BFA&text_color=E5DDF5" width="85%"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=k-kinairah&repo=perya-color-game&bg_color=0D162B&title_color=FF75AA&icon_color=F04491&text_color=E7DDEC&hide_border=true" width="90%" />
   </a>
   <br/>
   <a href="https://perya.fun/">
-    <img src="https://img.shields.io/badge/PLAY_LIVE_DEMO-7046A5?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+    <img src="https://img.shields.io/badge/PLAY%20LIVE%20DEMO-F04491?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-<!-- ================================================= -->
-<!--                 GITHUB ANALYTICS                  -->
-<!-- ================================================= -->
+<!-- ================================================== -->
+<!--                 GITHUB STATISTICS                  -->
+<!-- ================================================== -->
 
-## `04` — GITHUB ANALYTICS
+## ✦ 04 / GITHUB ANALYTICS
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=k-kinairah&show_icons=true&rank_icon=github&hide_border=true&bg_color=100B1D&title_color=C4A7FF&icon_color=A78BFA&text_color=E5DDF5"
-    height="170"
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=k-kinairah&show_icons=true&hide_border=true&bg_color=0D162B&title_color=FF75AA&icon_color=F04491&text_color=E7DDEC"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=k-kinairah&layout=compact&hide_border=true&bg_color=100B1D&title_color=C4A7FF&text_color=E5DDF5"
-    height="170"
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=k-kinairah&layout=compact&hide_border=true&bg_color=0D162B&title_color=FF75AA&text_color=E7DDEC"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=k-kinairah&theme=tokyonight&hide_border=true&background=100B1D&ring=A78BFA&fire=C4A7FF&currStreakLabel=C4A7FF"
-    width="75%"
+    width="80%"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=k-kinairah&hide_border=true&background=0D162B&ring=F04491&fire=FF75AA&currStreakLabel=FF75AA&sideLabels=E7DDEC&dates=AFA5C8"
   />
 </p>
 
 ---
 
-<!-- ================================================= -->
-<!--               CONTRIBUTION GRAPH                  -->
-<!-- ================================================= -->
+<!-- ================================================== -->
+<!--                CONTRIBUTION GRAPH                  -->
+<!-- ================================================== -->
 
-## `05` — CONTRIBUTION ACTIVITY
+## ✦ 05 / CONTRIBUTION ACTIVITY
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=k-kinairah&bg_color=100B1D&color=C4A7FF&line=9166D6&point=E9D5FF&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=k-kinairah&bg_color=0D162B&color=FF8EBB&line=F04491&point=FFD4E5&area=true&hide_border=true"
     width="100%"
   />
 </p>
 
 ---
 
-<!-- ================================================= -->
-<!--                TERMINAL SECTION                   -->
-<!-- ================================================= -->
+<!-- ================================================== -->
+<!--                TERMINAL SECTION                    -->
+<!-- ================================================== -->
 
-## `06` — DEVELOPER TERMINAL
+## ✦ 06 / SYSTEM TERMINAL
 
 ```bash
-kinira@github:~$ whoami
+┌──(kinira㉿github)-[~]
+└─$ whoami
 
-Computer Science Student
-Aspiring Software Developer
+  Kin Ira
+  Computer Science Student
+  Aspiring Software Developer
 
-kinira@github:~$ interests
+┌──(kinira㉿github)-[~]
+└─$ cat interests.txt
 
-> Full-stack Development
-> Artificial Intelligence
-> Software Engineering
-> Automation
+  > Full-Stack Development
+  > Artificial Intelligence
+  > Software Engineering
+  > Automation
 
-kinira@github:~$ current_status
+┌──(kinira㉿github)-[~]
+└─$ status --current
 
-[+] Learning
-[+] Building
-[+] Experimenting
-[+] Improving
+  [ OK ] Learning
+  [ OK ] Building
+  [ OK ] Experimenting
+  [ OK ] Improving
 
-kinira@github:~$ echo "Keep building."
+┌──(kinira㉿github)-[~]
+└─$ echo "Keep building."
 
-Keep building.
+  Keep building.
 ```
 
 ---
 
-<!-- ================================================= -->
-<!--                      FOOTER                       -->
-<!-- ================================================= -->
+<!-- ================================================== -->
+<!--                    CONTACT                         -->
+<!-- ================================================== -->
+
+## ✦ 07 / LET'S CONNECT
 
 <p align="center">
-  <i>"Great things are built one line of code at a time."</i>
-  <br/><br/>
-  <b>Thanks for visiting my profile!</b>
+  Interested in collaborating, discussing projects, or connecting with other developers?
   <br/>
-  <sub>Designed & built by Kin Ira · 2026</sub>
+  Feel free to reach out!
+</p>
+
+<p align="center">
+  <a href="https://cinie.vercel.app">
+    <img src="https://img.shields.io/badge/MY%20PORTFOLIO-F04491?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/kinairah">
+    <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-25203F?style=for-the-badge&logo=linkedin&logoColor=FF8EBB"/>
+  </a>
+</p>
+
+<p align="center">
+  <sub>DESIGNED & BUILT BY KIN IRA</sub>
+  <br/>
+  <i>Curiosity creates. Code brings it to life.</i>
 </p>
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:AA83D6,40:7046A5,75:35215E,100:100B1D&height=110&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:F04491,40:71385F,75:25203F,100:0D162B&height=120&section=footer"
     width="100%"
   />
 </p>
